@@ -318,11 +318,13 @@ MonoBehaviour:
   dialoguePanel: {fileID: 2017537412}
   nameText: {fileID: 2017537411}
   dialogueText: {fileID: 2017537410}
-  npcName: Tester
+  npcName: Phillip
   firstDialogueLines:
-  - hu
+  - Hey, so I heard you volunteered to help save the world.
+  - "It shouldn\u2019t be that hard, just find the problem and stop it. Easy, right? "
+  - Good luck. Careful not to get lost back there.
   repeatDialogueLines:
-  - hello
+  - Good luck. Careful not to get lost back there.
   typingSpeed: 0.04
 --- !u!61 &307230682
 BoxCollider2D:
@@ -784,9 +786,13 @@ MonoBehaviour:
   dialoguePanel: {fileID: 2017537412}
   nameText: {fileID: 2017537411}
   dialogueText: {fileID: 2017537410}
-  npcName: Tester
-  firstDialogueLines: []
-  repeatDialogueLines: []
+  npcName: Sarah
+  firstDialogueLines:
+  - Hey, do you think you could bring me back a souvenir?
+  - Everything around here sucks, and I want something cool.
+  - Even something small like a blade of grass would be nice, especially since we can't even go outside.
+  repeatDialogueLines:
+  - Don't forget my souvenir.
   typingSpeed: 0.04
 --- !u!212 &668441837
 SpriteRenderer:
@@ -3212,12 +3218,16 @@ PrefabInstance:
     m_TransformParent: {fileID: 0}
     m_Modifications:
     - target: {fileID: 2345527359087419435, guid: 92d2f5b7a989c144d8154466008a350f, type: 3}
+      propertyPath: runSpeed
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 2345527359087419435, guid: 92d2f5b7a989c144d8154466008a350f, type: 3}
       propertyPath: jumpForce
       value: 7
       objectReference: {fileID: 0}
     - target: {fileID: 2345527359087419435, guid: 92d2f5b7a989c144d8154466008a350f, type: 3}
       propertyPath: walkSpeed
-      value: 2
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 2345527359087419435, guid: 92d2f5b7a989c144d8154466008a350f, type: 3}
       propertyPath: groundLayer.m_Bits
@@ -3233,11 +3243,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6044048985521513712, guid: 92d2f5b7a989c144d8154466008a350f, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -0.117
+      value: -3.325
       objectReference: {fileID: 0}
     - target: {fileID: 6044048985521513712, guid: 92d2f5b7a989c144d8154466008a350f, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -1.627
+      value: -1.645
       objectReference: {fileID: 0}
     - target: {fileID: 6044048985521513712, guid: 92d2f5b7a989c144d8154466008a350f, type: 3}
       propertyPath: m_LocalPosition.z
@@ -3389,8 +3399,12 @@ MonoBehaviour:
   dialoguePanel: {fileID: 2017537412}
   nameText: {fileID: 2017537411}
   dialogueText: {fileID: 2017537410}
-  npcName: Tester
-  firstDialogueLines: []
+  npcName: Simon
+  firstDialogueLines:
+  - "So, you\u2019re the one who volunteered. I wish we didn\u2019t have to place all our hopes on one person, but it\u2019s what we have to do. "
+  - 'As you know, our world is uninhabitable after the super volcano erupted all those years ago. '
+  - Your mission is to find a way to stop the volcano from erupting, no matter the cost.
+  - Take this time machine, head back to the past, and stop that volcano.
   repeatDialogueLines: []
   typingSpeed: 0.04
 --- !u!212 &1353815325
@@ -4186,7 +4200,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4932385703463410185, guid: e47bf88d48628db4fa6b92357964c0b9, type: 3}
       propertyPath: m_IsActive
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 7892223458278418692, guid: e47bf88d48628db4fa6b92357964c0b9, type: 3}
       propertyPath: m_Pivot.x

@@ -68278,9 +68278,13 @@ MonoBehaviour:
   dialoguePanel: {fileID: 1360964037}
   nameText: {fileID: 1360964036}
   dialogueText: {fileID: 1360964035}
-  npcName: Tester
-  firstDialogueLines: []
-  repeatDialogueLines: []
+  npcName: Old Man
+  firstDialogueLines:
+  - Hey, where did you come from?
+  - Oh well. Just stay away from that pit over there.
+  - My cousin fell down there and he never came back,
+  repeatDialogueLines:
+  - I'd stay away from the pit if I were you.
   typingSpeed: 0.04
 --- !u!1 &858225652
 GameObject:
@@ -68755,9 +68759,13 @@ MonoBehaviour:
   dialoguePanel: {fileID: 1360964037}
   nameText: {fileID: 1360964036}
   dialogueText: {fileID: 1360964035}
-  npcName: Tester
-  firstDialogueLines: []
-  repeatDialogueLines: []
+  npcName: Woman
+  firstDialogueLines:
+  - I've heard rumors of a disaster caused by the pit over there.
+  - I don't really believe it, but that guy over there seems to think so.
+  - If you're curious to see, it's just past here.
+  repeatDialogueLines:
+  - If you're curious to see, it's just past here.
   typingSpeed: 0.04
 --- !u!61 &1030724373
 BoxCollider2D:
@@ -71018,7 +71026,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4932385703463410185, guid: e47bf88d48628db4fa6b92357964c0b9, type: 3}
       propertyPath: m_IsActive
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 7892223458278418692, guid: e47bf88d48628db4fa6b92357964c0b9, type: 3}
       propertyPath: m_Pivot.x
@@ -71258,9 +71266,13 @@ MonoBehaviour:
   dialoguePanel: {fileID: 1360964037}
   nameText: {fileID: 1360964036}
   dialogueText: {fileID: 1360964035}
-  npcName: Tester
-  firstDialogueLines: []
-  repeatDialogueLines: []
+  npcName: Boy
+  firstDialogueLines:
+  - Hey mister! Have you seen my dad?
+  - The old guy down there said he's busy with his work, but he's been busy for a while now.
+  - Maybe I'll go play by that hole over there later.
+  repeatDialogueLines:
+  - Let me know if you see him.
   typingSpeed: 0.04
 --- !u!61 &1865715960
 BoxCollider2D:
