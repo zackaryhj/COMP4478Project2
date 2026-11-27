@@ -68,10 +68,12 @@ public class NPCBehaviour : MonoBehaviour{
 
     private void NextLine(){
         if (isTyping){
-            StopCoroutine(typingCoroutine);
+            if (typingCoroutine != null){
+                StopCoroutine(typingCoroutine);
+                typingCoroutine = null;
+            }
             dialogueText.text = currentDialogueLines[currentLine];
             isTyping = false;
-            typingCoroutine = null;
             return;
         }
         currentLine++;
@@ -109,23 +111,29 @@ public class NPCBehaviour : MonoBehaviour{
             StopCoroutine(typingCoroutine);
             typingCoroutine = null;
         }
-        playerMovement.canMove = true;
+        if (playerMovement != null){
+            playerMovement.canMove = true;
+        }
         dialoguePanel.SetActive(false);
     }
 
     private void OnTriggerEnter2D(Collider2D other){
-        if (other.CompareTag("Player")){
+        PlayerMovement.movement = other.GetComponentInParent<PlayerMovement>();
+        if (movement != null){
+            playerMovement = movement;
             playerNearby = true;
-            Debug.Log("Press E to talk");
+            Debug.Log("press e to talk");
         }
     }
 
     private void OnTriggerExit2D(Collider2D other){
-        if (other.CompareTag("Player")){
+        PlayerMovement.movement = other.GetComponentInParent<PlayerMovement>();
+        if (movement != null && movement == playerMovement){
             playerNearby = false;
             if (isTalking){
                 EndDialogue();
-                }
+            }
+            playerMovement = null;
         }
     }
 }
