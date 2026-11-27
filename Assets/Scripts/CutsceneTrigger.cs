@@ -39,6 +39,7 @@ public class CutsceneTrigger : MonoBehaviour
         if (player != null)
         {
             playerScript.canMove = false;
+            
         }
         if (director != null)
         {
