@@ -1,4 +1,5 @@
 using UnityEngine;
+using UnityEngine.SceneManagement;
 using UnityEngine.Playables;
 
 public class CutsceneTrigger : MonoBehaviour
@@ -54,6 +55,7 @@ public class CutsceneTrigger : MonoBehaviour
             {
                 playerScript.canMove = true;
             } 
+            SceneManager.LoadScene("PastScene");
         }
     }
 }
