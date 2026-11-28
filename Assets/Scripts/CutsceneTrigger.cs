@@ -7,6 +7,7 @@ public class CutsceneTrigger : MonoBehaviour
     private PlayableDirector director;
     [SerializeField] GameObject player;
     private PlayerMovement playerScript;
+    [SerializeField] string sceneName;
 
     void Awake()
     {
