@@ -57,7 +57,7 @@ public class CutsceneTrigger : MonoBehaviour
             {
                 playerScript.canMove = true;
             } 
-            SceneManager.LoadScene("PastScene");
+            SceneManager.LoadScene(sceneName);
         }
     }
 }

@@ -68399,7 +68399,7 @@ PrefabInstance:
       objectReference: {fileID: 1071859085}
     - target: {fileID: 8375731508022388674, guid: c68cb6fbf817f65408778c83b856a498, type: 3}
       propertyPath: sceneName
-      value: PastScene
+      value: EndScene
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
